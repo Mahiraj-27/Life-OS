@@ -1,0 +1,24 @@
+# Node dependencies
+client/node_modules/
+client/dist/
+client/build/
+client/.env*
+
+# Maven builds & packages
+server/target/
+server/.env
+server/*.jar
+
+# IDE configurations
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
